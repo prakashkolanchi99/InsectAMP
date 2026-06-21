@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insectamp"
+version = "1.1.0"
+description = "Bioinformatics prediction suite for insect antimicrobial peptide discovery"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+authors = [{ name = "Prakash Kolanchi" }]
+license = { text = "MIT" }
+dependencies = [
+    "biopython>=1.83",
+    "pandas>=2.0",
+    "numpy>=1.26,<2.2",
+    "scikit-learn==1.6.1",
+    "tensorflow==2.19.0",
+    "keras==3.10.0",
+    "lightgbm>=4.0",
+    "joblib>=1.3",
+    "matplotlib>=3.8",
+    "logomaker>=0.8",
+    "torch>=2.2",
+    "fair-esm==2.0.0"
+]
+
+[project.scripts]
+insectamp = "insectamp.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["insectamp*"]
+
+[tool.setuptools.package-data]
+insectamp = ["models/README.md", "models/.gitkeep"]
