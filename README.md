@@ -184,18 +184,6 @@ bash scripts/verify_insectamp_runtime.sh input.fasta /absolute/path/to/InsectAMP
 
 Successful completion confirms that the Conda environment, package installation, command-line entry point, and model loading are functioning.
 
-## Recommended GitHub web upload
-
-Use two repositories:
-
-```text
-InsectAMP
-InsectAMP-model-weights
-```
-
-For each repository, open GitHub in a browser, create a new repository, select public visibility, choose **Add file → Upload files**, drag and drop the relevant files/folders, and then click **Commit changes**. GitHub supports browser-based file upload through the repository interface, including drag-and-drop upload. Large binary model files may require command-line Git or Git LFS if they exceed GitHub's normal file-size limits.
-
-
 ## Notes for biological interpretation
 
 InsectAMP predictions should be treated as computational evidence rather than direct functional confirmation. High-scoring sequences should be further assessed using biological context, signal peptide status, domain architecture, redundancy, taxonomic distribution, expression support, and experimental validation where appropriate.
