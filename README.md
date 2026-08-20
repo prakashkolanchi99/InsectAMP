@@ -195,15 +195,6 @@ InsectAMP-model-weights
 
 For each repository, open GitHub in a browser, create a new repository, select public visibility, choose **Add file → Upload files**, drag and drop the relevant files/folders, and then click **Commit changes**. GitHub supports browser-based file upload through the repository interface, including drag-and-drop upload. Large binary model files may require command-line Git or Git LFS if they exceed GitHub's normal file-size limits.
 
-## Citation
-
-If this software is used in a manuscript, thesis, preprint, or report, cite the GitHub repository and mention the software version, model-weight release, input dataset, and prediction settings used for analysis.
-
-Suggested wording:
-
-```text
-Candidate insect antimicrobial peptides were prioritized using InsectAMP, a bioinformatics prediction suite integrating peptide physicochemical descriptors and trained ensemble learning models.
-```
 
 ## Notes for biological interpretation
 
